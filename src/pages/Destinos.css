@@ -1,0 +1,67 @@
+.cabecalho-destinos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 16px;
+}
+
+.cabecalho-destinos h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #1e293b;
+}
+
+.botao-novo-destino {
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.botao-novo-destino:hover {
+  background-color: #0369a1;
+}
+
+.tabela-destinos {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.tabela-destinos th,
+.tabela-destinos td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tabela-destinos th {
+  background-color: #f1f5f9;
+  font-size: 14px;
+  color: #334155;
+}
+
+.botao-acao {
+  padding: 7px 12px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 4px;
+  background-color: #198754;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.botao-excluir {
+  background-color: #dc3545;
+}
+
+@media (max-width: 600px) {
+  .cabecalho-destinos {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

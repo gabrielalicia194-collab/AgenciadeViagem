@@ -1,0 +1,49 @@
+.menu-lateral {
+  width: 220px;
+  background-color: #dbeafe;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.menu-lateral h2 {
+  color: #0f4c81;
+  font-size: 20px;
+  margin-top: 0;
+}
+
+.menu-lateral ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-lateral li {
+  margin-bottom: 14px;
+}
+
+.menu-lateral a {
+  text-decoration: none;
+  color: #1e293b;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.menu-lateral a:hover {
+  color: #0f4c81;
+}
+
+.botao-sair {
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: #dc3545;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.botao-sair:hover {
+  background-color: #b02a37;
+}
